@@ -1,0 +1,10 @@
+{
+  "name": "repo-180",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^4.19.2",
+    "lodash": "^4.17.21",
+    "axios": "^1.7.2"
+  }
+}
